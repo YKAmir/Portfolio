@@ -1,0 +1,973 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amir Hosain — AI Automation Engineer</title>
+<meta name="description" content="I build AI automation systems that eliminate manual work and scale operations for founders, agencies, and SMBs. n8n, OpenAI, Claude API, CRM automation, and more." />
+<meta name="keywords" content="AI automation engineer, n8n automation, business automation, AI workflows, OpenAI API, Claude API, CRM automation" />
+<meta property="og:title" content="Amir Zeninamir — AI Automation Engineer" />
+<meta property="og:description" content="I build AI systems that replace manual work. Specializing in n8n, AI agents, and business process automation." />
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="images/deep-learning.png" type="photo/svg+xml" />
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Amir<span>.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button class="nav-cta" onclick="scrollToSection('cta')">Work With Me</button>
+  <button class="nav-mobile-toggle" aria-label="Menu" onclick="toggleMobileMenu(this)">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-tag">
+        <span class="dot"></span>
+        Available for new projects — Q3 2026
+      </div>
+
+      <h1>I Build AI Systems That<br /><em>Eliminate</em> Manual Work.</h1>
+
+      <p class="hero-sub">
+        Specializing in n8n automation, AI agents, and business process engineering.
+        I help founders and teams reclaim hundreds of hours — and scale without hiring.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="scrollToSection('cta')">
+          Start a Project →
+        </button>
+        <button class="btn-secondary" onclick="scrollToSection('work')">
+          View PORTFOLIO
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-header">
+        <span class="hero-card-title">Live Automation Monitor</span>
+        <div class="status-dot"></div>
+      </div>
+
+      <div class="counter-grid">
+        <div class="counter-item">
+          <div class="counter-val accent" id="hours-counter">0</div>
+          <div class="counter-lbl">Nodes Shipped</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-val" id="workflows-counter">0</div>
+          <div class="counter-lbl">Workflows Deployed</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-val" id="tasks-counter">0</div>
+          <div class="counter-lbl">AI Calls Handled</div>
+        </div>
+        <div class="counter-item">
+          <div class="counter-val accent">&lt; 12h</div>
+          <div class="counter-lbl">First Response</div>
+        </div>
+      </div>
+
+      <div class="hero-flow">
+        <div class="flow-step">
+          <div class="flow-icon">🤖</div>
+          AI Booking Receptionist
+          <span class="flow-status">live</span>
+        </div>
+        <div class="flow-step">
+          <div class="flow-icon">📧</div>
+          Lead Qualification Engine
+          <span class="flow-status running">running</span>
+        </div>
+        <div class="flow-step">
+          <div class="flow-icon">🧠</div>
+          Multi-Agent Research System
+          <span class="flow-status">live</span>
+        </div>
+        <div class="flow-step">
+          <div class="flow-icon">📊</div>
+          Report Auto-Generator
+          <span class="flow-status running">running</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div id="trust">
+  <div class="trust-inner">
+    <p class="trust-label">Built & deployed on real infrastructure</p>
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-val"><span id="stat-hours">0</span></div>
+        <div class="stat-lbl">Production Systems</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span id="stat-projects">0</span></div>
+        <div class="stat-lbl">AI Agents Deployed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span id="stat-workflows">0</span><span>+</span></div>
+        <div class="stat-lbl">Workflow Nodes Built</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span>13</span></div>
+        <div class="stat-lbl">Unique Architectures</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">What I Build</div>
+      <h2>Business Outcomes,<br />Not Just Tools</h2>
+      <p>Every system I build solves a real operational problem — less time wasted, more revenue captured, and workflows your team can actually maintain.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon">🤖</div>
+        <h3>AI Lead Qualification</h3>
+        <p>Inbound leads automatically scored, enriched, and routed to the right salesperson — before a human ever touches them.</p>
+        <span class="service-tag">n8n · OpenAI · CRM</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🔗</div>
+        <h3>CRM Automation</h3>
+        <p>Contacts created, deals updated, and follow-ups triggered the instant something happens — across every tool in your stack.</p>
+        <span class="service-tag">HubSpot · Salesforce · Webhooks</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">💬</div>
+        <h3>Customer Support AI</h3>
+        <p>An AI agent that handles tier-1 support tickets with context from your docs, CRM, and order history — 24/7, no headcount required.</p>
+        <span class="service-tag">Claude API · Slack · Zendesk</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">📬</div>
+        <h3>Email Automation</h3>
+        <p>Intelligent outreach sequences that adapt to prospect behavior, auto-personalize, and log every touchpoint back to your CRM.</p>
+        <span class="service-tag">Gmail API · OpenAI · Google Sheets</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">⚙️</div>
+        <h3>Internal Business Systems</h3>
+        <p>Operations dashboards, approval workflows, and data pipelines that replace spreadsheets and Slack threads with reliable systems.</p>
+        <span class="service-tag">n8n · Airtable · REST APIs</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">📈</div>
+        <h3>Sales Process Automation</h3>
+        <p>From first touch to closed-won — automated follow-ups, proposal generation, and deal tracking that lets your team focus on selling.</p>
+        <span class="service-tag">OpenAI · Google Workspace · Discord</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🧠</div>
+        <h3>AI Agents</h3>
+        <p>Autonomous agents that research, decide, and act — handling multi-step workflows that used to require a full-time employee.</p>
+        <span class="service-tag">Claude API · OpenAI · n8n</span>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">📊</div>
+        <h3>Business Dashboards</h3>
+        <p>Real-time reporting pipelines that pull data from every source into one clean view — updated automatically, no manual exports.</p>
+        <span class="service-tag">Google Sheets · REST APIs · Webhooks</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="work">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">Case Studies</div>
+      <h2>Real Systems.<br />Deployed & Working.</h2>
+      <p>Three production systems built from scratch — each with a different architecture, each solving a real operational problem.</p>
+    </div>
+
+    <div class="case-studies">
+
+      <!-- Case Study 1 — RAG System (FEATURED) -->
+      <div class="case-card fade-up case-card--featured">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge case-badge--featured">RAG System · Vector Search · 4 Workflows</span>
+              <span class="case-industry">Enterprise Knowledge Management · Any Industry</span>
+            </div>
+            <h3>Production-Grade RAG System — 4-Workflow Knowledge Base That Ingests, Embeds & Answers From Your Own Documents</h3>
+            <p class="case-desc">Most businesses have critical knowledge scattered across Google Drive, Notion, and internal docs — completely unsearchable by AI. I built a modular 4-workflow RAG system that automatically ingests documents from multiple sources, chunks and embeds them into a vector database, and exposes a conversational chat interface that answers questions with source citations and confidence scoring.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">4</div>
+              <div class="lbl">Production Workflows</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">3</div>
+              <div class="lbl">Ingestion Sources</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Doc-to-Vector Pipeline</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/RAG_System_-_WF4_Agentic_Query_Engine_Chat_Interface_.png" alt="RAG System — Agentic Query Engine Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Enterprise teams sit on thousands of documents — SOPs, product specs, meeting notes, research — that no AI can access because they live in silos. Every time an employee or customer needs an answer, they search manually, ask a colleague, or get an outdated response. There's no scalable way to make institutional knowledge queryable without engineering a full RAG pipeline from scratch.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A modular 4-workflow system built in n8n: <strong>WF1</strong> watches a Google Drive folder and auto-ingests new files (PDF, TXT, MD, DOCX) — detecting file type, downloading, chunking with 500-char windows and 50-char overlap, embedding via OpenAI, and upserting to Supabase pgvector. <strong>WF2</strong> runs every 6 hours to sync all Notion pages — extracting block content, deduplicating old vectors by page ID, re-chunking and re-embedding. <strong>WF3</strong> accepts manual ingestion via webhook — supporting both raw text and URLs, with HTML stripping and smart chunking at 600-char windows. <strong>WF4</strong> is the chat interface: an agentic GPT-4o-mini orchestrator with 10-turn conversation memory that searches the vector KB with up to 3 query variations, produces structured responses with source citations and HIGH/MEDIUM/LOW confidence scores, and logs all queries and low-confidence gaps to Google Sheets for KB improvement.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">Supabase pgvector</span>
+              <span class="tag">OpenAI GPT-4o-mini</span>
+              <span class="tag">OpenAI Embeddings (text-embedding-3-small)</span>
+              <span class="tag">Google Drive API</span>
+              <span class="tag">Notion API</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Webhook</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('rag-system')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 2 (was 1) -->
+      <!-- WhatsApp AI Agent + CRM -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">WhatsApp AI Agent · Multimodal · CRM</span>
+              <span class="case-industry">Sales & Support · Any Customer-Facing Business</span>
+            </div>
+            <h3>WhatsApp AI Agent That Handles Text, Voice, Images & Documents — With CRM Logging and Human Handoff</h3>
+            <p class="case-desc">Businesses lose leads and customers daily because WhatsApp messages go unanswered or get delayed. I built a fully agentic WhatsApp assistant that understands every message type, looks up customer history, answers from a knowledge base, books appointments, checks orders — and escalates to a human only when genuinely needed.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">4</div>
+              <div class="lbl">Message Types Handled</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">4</div>
+              <div class="lbl">AI Tools Available</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">CRM Sync & Handoff</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/WhatsApp_AI_Agent___CRM.png" alt="WhatsApp AI Agent + CRM — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>WhatsApp is the primary communication channel for millions of businesses globally — yet most handle it manually, with slow responses, no customer history, and zero consistency. Leads ask questions at 11pm and hear back in 48 hours. Support teams answer the same questions repeatedly. There's no record of who said what, and no way to scale without hiring more staff.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A WhatsApp Business Cloud API webhook triggers on every incoming message. A type-detection router branches into four parallel paths: text passes through directly; images are downloaded and described using GPT-4o Vision; audio messages are downloaded and transcribed via OpenAI Whisper; documents are extracted as text via PDF parser. All four paths converge into a single normalized message. A GPT-4o agent with 12-turn per-customer conversation memory then processes the message using four callable tools: CRM Lookup (customer history by phone), Knowledge Base Search (semantic RAG over company docs), Appointment Booking (calendar API), and Order Status Check. The agent outputs a structured JSON response with reply text, confidence score, needs_human flag, and intent label. A confidence router sends high-confidence replies directly via WhatsApp; low-confidence cases notify the team on Slack with a pre-drafted reply and send the customer a holding message. Every interaction updates the CRM and is logged to Supabase with full conversation context.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">WhatsApp Business Cloud API</span>
+              <span class="tag">OpenAI GPT-4o</span>
+              <span class="tag">OpenAI Whisper</span>
+              <span class="tag">GPT-4o Vision</span>
+              <span class="tag">Supabase (RAG + Logs)</span>
+              <span class="tag">CRM API</span>
+              <span class="tag">Slack Webhooks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('whatsapp-agent')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 3 (was 1) -->
+      <!-- AI Invoice & Document Processing -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">Document AI · Finance Automation · GPT-4o Vision</span>
+              <span class="case-industry">Finance · Operations · Any Invoice-Heavy Business</span>
+            </div>
+            <h3>AI Invoice & Document Processing System — From Email Attachment to Approval Decision in Seconds</h3>
+            <p class="case-desc">Finance teams spend hours manually keying invoice data, chasing approvals, and managing payment queues. I built a system that reads every invoice automatically using GPT-4o Vision, validates it against business rules, routes it to the correct approval tier, notifies the right people, and logs everything — with zero manual data entry.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Data Extraction</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">4 Tiers</div>
+              <div class="lbl">Approval Routing</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">0</div>
+              <div class="lbl">Manual Data Entry</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/AI_Invoice___Document_Processing_System.png" alt="AI Invoice & Document Processing System — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Finance teams at growing companies process dozens to hundreds of invoices weekly — each requiring manual data entry, verification against purchase orders, approval routing based on amount, and follow-up communication with vendors. Errors in keying amounts or missing due dates cost real money. The entire process is slow, error-prone, and entirely dependent on human availability.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A dual-trigger pipeline that accepts invoices from both email (Gmail) and manual upload (webhook). Every document is normalized into a consistent format, then passed to GPT-4o Vision with a structured extraction prompt that pulls 20+ fields: invoice number, dates, vendor details, line items, subtotal, tax, total, currency, payment terms, and PO reference — all as structured JSON. A Validation Engine applies business rules: mandatory field checks, math verification (subtotal + tax = total), overdue date detection, and amount-based approval tier assignment. Documents under $5,000 with 85%+ AI confidence are auto-approved; $5k–$50k goes to manager review; above $50k requires executive sign-off; documents with critical errors are rejected. The finance team receives a full notification email per document. Vendors receive an automated acknowledgement. Everything is logged to Google Sheets with 20+ fields per record, and non-auto-approved invoices are added to a Pending Review queue.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">OpenAI GPT-4o Vision</span>
+              <span class="tag">Gmail API</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Webhook</span>
+              <span class="tag">Validation Engine</span>
+              <span class="tag">4-Tier Approval Router</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('invoice-processor')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 4 (was 1) -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">AI + Email Automation</span>
+              <span class="case-industry">SaaS · Lead Generation</span>
+            </div>
+            <h3>AI Lead Qualification Engine That Scores, Segments, and Follows Up — Automatically</h3>
+            <p class="case-desc">Manual lead review kills response time and conversion. I built a pipeline that scores every inbound lead with AI, sends tiered outreach emails, and logs everything to a CRM — zero human effort.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">Hot/Warm/Cold</div>
+              <div class="lbl">AI Scoring Tiers</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Follow-up Emails</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">100%</div>
+              <div class="lbl">Leads Logged</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/AI_Lead_Qualification_Engine.png" alt="AI Lead Qualification Engine — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Sales teams treat every inbound lead the same — wasting time on cold leads while hot prospects wait too long for a response. Manual qualification doesn't scale.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A webhook-triggered n8n pipeline cleans lead data, scores it with GPT-4o-mini against ICP criteria (Hot / Warm / Cold), sends a tailored outreach email per tier via SMTP, waits for follow-up timing, checks for response, and logs every touchpoint to Google Sheets.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">OpenAI GPT-4o-mini</span>
+              <span class="tag">Mailtrap SMTP</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Webhook</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('crm-sync')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">Multi-Agent System</span>
+              <span class="case-industry">Research · Business Intelligence</span>
+            </div>
+            <h3>4-Agent Research System That Produces Full Business Reports in Under 3 Minutes</h3>
+            <p class="case-desc">Manual market research takes hours and still misses things. I built a chain of 4 specialized AI agents that each handle one research dimension — then a synthesizer compiles a complete Google Doc report automatically.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">4</div>
+              <div class="lbl">AI Agents in Chain</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">&lt; 3min</div>
+              <div class="lbl">Full Report Time</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Google Doc Output</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/4-Agent_Research_System.png" alt="4-Agent Research System — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Business research — market overview, competitor analysis, market sizing, SWOT — takes a team hours to compile. The output is often inconsistent and never delivered fast enough for decision-making.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A webhook-triggered pipeline runs 4 specialized GPT-4o-mini agents in sequence: Overview Agent → Competitor Agent → Market Agent → SWOT Agent. Each passes context to the next. A Synthesizer agent combines all outputs, then the system creates a real Google Doc and writes the formatted report directly into it — all logged to Google Sheets.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">OpenAI GPT-4o-mini</span>
+              <span class="tag">Google Docs API</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Webhook</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('ai-support')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 4 -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">AI Agent · HR Automation</span>
+              <span class="case-industry">Recruitment · Talent Screening</span>
+            </div>
+            <h3>AI Recruitment Agent That Screens Resumes, Scores Candidates & Sends Interview Invites — Automatically</h3>
+            <p class="case-desc">Hiring teams waste hours manually reading resumes that don't match. I built an AI agent that reads every resume, scores it against the job requirements, routes candidates into tiers, and handles all follow-up emails — with zero human effort per application.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Resume Screening</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">3 Tiers</div>
+              <div class="lbl">Excellent / Review / Reject</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">0</div>
+              <div class="lbl">Manual Emails Needed</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/AI_Recruitment_Screening___Candidate_Shortlisting_Agent.png" alt="AI Recruitment Screening Agent — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Recruiting teams spend hours reading resumes manually — most of which don't match the job requirements at all. High-quality candidates get lost in the pile, response times are slow, and the entire process depends on one person's availability and judgment.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A webhook-triggered pipeline receives each application, fetches the job description from Google Sheets, downloads and extracts text from the resume PDF, then runs it through a GPT-4o AI agent with a structured output parser. The agent scores the candidate 0–100 and assigns a tier: Excellent (interview invite sent automatically via Gmail + Slack alert to HR), Review (Slack alert for human judgment), or Reject (polite decline email sent automatically). Every candidate is logged to a master Google Sheet with full scoring details.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">OpenAI GPT-4o</span>
+              <span class="tag">Structured Output Parser</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Gmail API</span>
+              <span class="tag">Slack API</span>
+              <span class="tag">PDF Text Extraction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('recruitment')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 5 -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">Agentic AI · Enterprise Support</span>
+              <span class="case-industry">SaaS · Customer Operations</span>
+            </div>
+            <h3>Agentic Support Engine With Vector Search, CRM Context & Self-Improving Feedback Loop</h3>
+            <p class="case-desc">Support teams drown in repetitive tickets while high-value issues go unresolved. I built a fully agentic pipeline that classifies every ticket, retrieves live context from a vector KB and CRM, drafts a response using GPT-4.1, auto-sends when confidence exceeds 85%, escalates edge cases to Slack, and feeds every approved response back into the knowledge base — making the system smarter with every ticket resolved.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">85%+</div>
+              <div class="lbl">Confidence → Auto-Send</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Escalation to Slack</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Self-Improving</div>
+              <div class="lbl">Vector DB Feedback Loop</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/02_-_Agentic_Support_Engine.png" alt="Agentic Support Engine — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Support teams waste capacity on repetitive, low-complexity tickets — while truly urgent or complex issues compete for the same queue. Without intelligent triage, response quality is inconsistent, context is lost between tools, and there's no mechanism for the system to improve over time. Every ticket is handled from scratch.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>A webhook-triggered pipeline normalizes incoming tickets from any channel (email, chat, form), then an Intent Classifier Agent (GPT-4.1-mini) categorizes the ticket as billing, technical, or general. Three tools run in parallel: a vector search against the company knowledge base (Supabase), a CRM lookup for customer history, and — for billing intents — a live order database query. An Orchestrator Agent (GPT-4.1) synthesizes all context and drafts a personalized response with an escalation decision. Tickets above 85% confidence are auto-sent; below that threshold, they're queued for human review in Google Sheets with a draft pre-filled. Every resolved response is embedded and upserted back into the vector KB, creating a self-improving knowledge loop. All outcomes are logged to an analytics dashboard.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">OpenAI GPT-4.1 & GPT-4.1-mini</span>
+              <span class="tag">Supabase Vector DB</span>
+              <span class="tag">CRM API</span>
+              <span class="tag">Billing API</span>
+              <span class="tag">Google Sheets</span>
+              <span class="tag">Slack Webhooks</span>
+              <span class="tag">OpenAI Embeddings</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('support-engine')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+      <!-- Case Study 6 -->
+      <div class="case-card fade-up">
+        <div class="case-header">
+          <div>
+            <div class="case-meta">
+              <span class="case-badge">Content Automation · Telegram Bot</span>
+              <span class="case-industry">Marketing · Content Operations</span>
+            </div>
+            <h3>AI Content Factory — Telegram-Powered Approval Pipeline That Publishes to Google Docs in One Tap</h3>
+            <p class="case-desc">Content teams spend hours routing drafts for approval, making manual edits, and copying content across platforms. I built a Telegram bot approval handler that lets editors approve or request edits on AI-generated content with a single button tap — instantly creating a structured Google Doc and updating the content calendar.</p>
+          </div>
+          <div class="case-results-mini">
+            <div class="result-chip">
+              <div class="num">1-Tap</div>
+              <div class="lbl">Approve to Google Doc</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">Auto</div>
+              <div class="lbl">Content Calendar Update</div>
+            </div>
+            <div class="result-chip">
+              <div class="num">5 Formats</div>
+              <div class="lbl">Blog · LinkedIn · IG · X · Email</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-screenshot">
+          <img src="images/AI_Content_Factory_-_Telegram_Approval_Handler.png" alt="AI Content Factory Telegram Approval Handler — n8n Workflow" loading="lazy" />
+        </div>
+
+        <div class="case-body">
+          <div class="case-section">
+            <div class="case-section-label">The Problem</div>
+            <p>Marketing teams generating AI content at scale face a bottleneck at the approval stage: drafts sit in email threads, edits are communicated verbally, publication is delayed, and the content calendar falls out of sync. There's no structured handoff between content generation and distribution — everything is manual after the AI does its part.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">The Solution</div>
+            <p>This is Part 2 of an AI Content Factory system. When AI-generated content is ready for review, the editor receives a Telegram message with inline Approve / Edit buttons. A single tap triggers the full approval pipeline: the workflow parses the callback, fetches the full content package from Google Sheets, assembles a structured document (blog post, LinkedIn, Instagram, X/Twitter thread, and email newsletter), creates a Google Doc, writes all formatted content into it, updates the content calendar status and doc URL in the sheet, and sends a Telegram confirmation with the live doc link — in seconds.</p>
+          </div>
+          <div class="case-section">
+            <div class="case-section-label">Technologies</div>
+            <div class="tag-list">
+              <span class="tag">n8n (self-hosted)</span>
+              <span class="tag">Telegram Bot API</span>
+              <span class="tag">Google Sheets API</span>
+              <span class="tag">Google Docs API</span>
+              <span class="tag">Callback Query Handling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-footer">
+          <button class="btn-primary-sm" onclick="openProject('content-factory')">Read Full Case Study →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">How I Work</div>
+      <h2>A Process Built for<br />Reliable Delivery</h2>
+      <p>No surprises. Every engagement follows a structured process from first call to live system.</p>
+    </div>
+
+    <div class="process-steps fade-up">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3>Discovery</h3>
+        <p>I map your current workflow, identify the biggest time sinks, and define the exact system that solves your problem — not a generic solution.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3>Planning</h3>
+        <p>Full architecture diagram, tool selection, API audit, and timeline before a single line of code is written. You approve the plan first.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3>Design</h3>
+        <p>Workflow logic mapped out in detail — error handling, edge cases, and failure modes included from the start, not bolted on later.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3>Build</h3>
+        <p>Clean, modular automation built in n8n or code. Every node documented, every credential stored securely, every step reversible.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">05</div>
+        <h3>Testing</h3>
+        <p>Live data testing, edge case validation, and load testing before handoff. You review working demos, not screenshots.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">06</div>
+        <h3>Deploy</h3>
+        <p>Staged rollout with monitoring. Your team is trained on the system before it goes live. Rollback plan always in place.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">07</div>
+        <h3>Support</h3>
+        <p>30-day post-launch support included on every project. Documentation delivered so your team can operate the system independently.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<section id="why">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">Why Work With Me</div>
+      <h2>What Makes the<br />Difference</h2>
+      <p>The technical work is only part of it. Here's what clients actually say about working with me.</p>
+    </div>
+
+    <div class="why-grid fade-up">
+      <div class="why-item">
+        <div class="why-num">—01</div>
+        <h3>I Think in Business Terms First</h3>
+        <p>Every decision I make is tied to a business outcome. I don't build automation because it's technically interesting — I build it because it saves you money, time, or both. We agree on measurable success criteria before the first workflow is built.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-num">—02</div>
+        <h3>You'll Never Be in the Dark</h3>
+        <p>Weekly async updates, shared project boards, and a direct line to me — not a project manager. You see every decision explained in plain English. No technical jargon, no surprises at handoff.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-num">—03</div>
+        <h3>Systems You Can Actually Maintain</h3>
+        <p>Every automation I build is documented, modular, and designed so your team can understand and modify it. No black boxes. No single point of failure. No "only the contractor can change it."</p>
+      </div>
+      <div class="why-item">
+        <div class="why-num">—04</div>
+        <h3>Architecture That Scales With You</h3>
+        <p>I design systems for what your business will need in 12 months, not just today. Clean separation of concerns, proper error handling, and monitoring built in from day one — not added when things break.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-num">—05</div>
+        <h3>Delivery You Can Count On</h3>
+        <p>Timelines are realistic, scope is locked before work begins, and I flag potential delays before they become problems. If something changes, you know immediately — not on the day of the deadline.</p>
+      </div>
+      <div class="why-item">
+        <div class="why-num">—06</div>
+        <h3>Documentation That Actually Exists</h3>
+        <p>Full technical documentation, user guides, and architecture diagrams delivered with every project. Your team inherits the system, not a dependency on me. That's how I prefer it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STACK SECTION -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">Tech Stack</div>
+      <h2>Tools I Build With</h2>
+      <p>Every system is built on proven infrastructure — self-hosted, API-connected, and production-tested.</p>
+    </div>
+    <div class="testi-grid fade-up">
+      <div class="testi-card">
+        <div class="service-icon">⚙️</div>
+        <h3>Automation Core</h3>
+        <p>n8n (self-hosted on VPS), webhook triggers, REST APIs, error handling, retry logic, and modular workflow design.</p>
+        <div class="tag-list" style="margin-top:1rem">
+          <span class="tag">n8n</span><span class="tag">Webhooks</span><span class="tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="service-icon">🧠</div>
+        <h3>AI & Language Models</h3>
+        <p>OpenAI GPT-4o-mini for fast, cost-effective AI agents. Conversation memory, intent routing, and structured output prompting.</p>
+        <div class="tag-list" style="margin-top:1rem">
+          <span class="tag">OpenAI API</span><span class="tag">GPT-4o-mini</span><span class="tag">Claude API</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="service-icon">🔗</div>
+        <h3>Integrations</h3>
+        <p>Google Workspace (Sheets, Docs), Gmail API, SMTP email, and any platform that exposes a webhook or REST endpoint.</p>
+        <div class="tag-list" style="margin-top:1rem">
+          <span class="tag">Google Sheets</span><span class="tag">Google Docs</span><span class="tag">Gmail API</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="eyebrow">FAQ</div>
+      <h2>Common Questions</h2>
+    </div>
+
+    <div class="faq-list fade-up">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What's your typical project timeline?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Most automation projects take 2–4 weeks from kickoff to deployment. Simple integrations (2–3 tool sync, basic workflows) can ship in under a week. Complex AI agent systems or multi-platform builds typically take 3–6 weeks. I scope timelines precisely after the discovery call — and I build in buffer for real-world complexity.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What does a project cost?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Projects range from $500 for straightforward single-integration builds to $4,000+ for complex AI agent systems with multiple tools and custom logic. I price per project, not hourly — so you know the cost before work begins. We discuss your budget during the discovery call and I'll tell you honestly what's achievable within it.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do I need technical knowledge to work with you?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>No. My job is to translate your business problem into a working system — you describe the workflow you want to automate, I handle everything technical. Every deliverable includes plain-English documentation. Your team doesn't need to understand n8n or APIs to use or maintain the systems I build.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What tools and platforms do you work with?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>My core stack is n8n, OpenAI API, Claude API, Gmail API, Google Workspace, Google Sheets, Slack, Discord, HubSpot, Airtable, Salesforce, Shopify, Zapier, Make, and any platform with a REST API or webhook support. If your tool has an API, I can connect it.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What happens after the project is delivered?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Every project includes 30 days of post-launch support — bug fixes, adjustments, and questions at no additional cost. I also deliver full documentation so your team can operate the system independently. For ongoing support and iteration, I offer monthly retainers starting at $500/month.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do you work with early-stage startups?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Yes. Some of my best work has been with lean teams where automation makes the biggest difference — one good system can replace the need for a hire. I'm a good fit for startups that have found product-market fit and want to scale operations without scaling headcount proportionally.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner fade-up">
+      <div class="eyebrow" style="justify-content:center">Let's Build</div>
+      <h2>Tell Me About<br />Your Project</h2>
+      <p>Fill out the form below. I'll review it and get back to you within 24 hours to discuss what we can build together.</p>
+
+      <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" name="name" placeholder="Alex Johnson" required />
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" name="email" placeholder="alex@company.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="fcompany">Company / Business (optional)</label>
+          <input type="text" id="fcompany" name="company" placeholder="Acme Inc." />
+        </div>
+        <div class="form-group">
+          <label for="fbudget">Approximate Budget</label>
+          <select id="fbudget" name="budget" required>
+            <option value="" disabled selected>Select a range</option>
+            <option value="under-500">Under $500</option>
+            <option value="500-2000">$500 – $2,000</option>
+            <option value="2000-5000">$2,000 – $5,000</option>
+            <option value="5000+">$5,000+</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fmessage">Describe your automation need</label>
+          <textarea id="fmessage" name="message" rows="5" placeholder="What process do you want to automate? What tools are you using? What's the biggest pain point?" required></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="New project inquiry from Amir.dev" />
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center">
+          Send Message →
+        </button>
+        <div id="form-success" style="display:none;text-align:center;padding:1.5rem 1rem;color:var(--accent);font-family:var(--font-mono);font-size:0.85rem;letter-spacing:0.05em;">
+          ✓ Thank you for your message. It has been received successfully, and I will get in touch with you as soon as possible.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Amir<span>.</span>dev</div>
+    <ul class="footer-links">
+      <!-- <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li> -->
+      <li><a href="https://github.com/ScaleWAmir" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.upwork.com/freelancers/~0172f04b5e0fd28f94?mp_source=share" target="_blank" rel="noopener">Upwork</a></li>
+      <li><a href="mailto:scalewithamir@gmail.com">Email</a></li>
+    </ul>
+    <span class="footer-copy">© 2026 AmirHosain Ghasemi — AI Automation Engineer</span>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════
+     PROJECT PAGE OVERLAY
+══════════════════════════════════════════════ -->
+<div id="project-page" role="dialog" aria-label="Project Case Study">
+  <nav class="project-page-nav">
+    <button class="project-back" onclick="closeProject()">← Back to Portfolio</button>
+    <span style="font-family:var(--font-mono);font-size:11px;color:var(--text-3);letter-spacing:0.08em;text-transform:uppercase;" id="project-label">Case Study</span>
+  </nav>
+
+  <div class="project-page-content" id="project-content">
+    <!-- Populated by JS -->
+  </div>
+</div>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
